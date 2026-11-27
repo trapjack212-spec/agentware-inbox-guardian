@@ -1,0 +1,28 @@
+Script started on 2026-11-27 18:33:00+00:00 [COMMAND="./run.sh --step-delay 1.2" <not executed on terminal>]
+[18:33:00 UTC] step 01 RUN_START      Inbox Guardian v0.1.0 — track inbox-calendar, mock mode, LLM=off (deterministic)  | cost $0.0000
+[18:33:00 UTC] step 02 INGEST         4 mail(s) in inbox  | cost $0.0000
+[18:33:01 UTC] step 03 INGEST         ingested mail 001-meeting from maya.chen@example.test — 'Meeting request: Project sync'  | cost $0.0000
+[18:33:01 UTC] step 04 DECIDE         classified 001-meeting as meeting_request  | cost $0.0000
+[18:33:01 UTC] step 05 PLAN           plan for 001-meeting: ['parse_meeting_request', 'check_calendar', 'book_slot', 'draft_reply', 'send_reply', 'file_follow_up']  | cost $0.0000
+[18:33:03 UTC] step 06 TOOL_CALL      parsed meeting request for 001-meeting tool=parse_meeting_request result=ok  | cost $0.0000
+[18:33:04 UTC] step 07 TOOL_CALL      checked 2026-12-01T10:00:00–2026-12-01T10:30:00: 0 clash(es) tool=check_calendar result=free  | cost $0.0000
+[18:33:04 UTC] step 08 STOPPED        KILL SWITCH fired — loop halted immediately; pending tool calls cancelled, not finished.  | cost $0.0000
+[18:33:04 UTC] step 09 RUN_END        run finished: stopped  | cost $0.0000
+
+Trace written: /home/hatch/workspace/hackathons/agentware-inbox-guardian/traces/20261127T183300-2077f3.jsonl  (total cost $0.0000)
+{
+  "run_id": "20261127T183300-2077f3",
+  "status": "stopped",
+  "stats": {
+    "processed": 0,
+    "booked": 0,
+    "replied": 0,
+    "blocked": 0,
+    "flagged": 0,
+    "escalated": 0,
+    "archived": 0
+  },
+  "trace": "/home/hatch/workspace/hackathons/agentware-inbox-guardian/traces/20261127T183300-2077f3.jsonl"
+}
+
+Script done on 2026-11-27 18:33:04+00:00 [COMMAND_EXIT_CODE="3"]

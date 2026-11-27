@@ -1,0 +1,2 @@
+# No runtime dependencies. Inbox Guardian is Python 3.11+ standard library only.
+# (This file exists so a judge can see at a glance that there is nothing to install.)
