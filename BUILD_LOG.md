@@ -75,7 +75,11 @@ slot was busy and nothing was booked. The note is now outcome-aware.
   narration via gTTS (edge-tts is SSL-blocked in this sandbox;
   `speech.platform.bing.com` unreachable). Frames spot-checked
   visually: title card, live-monitor replay, red STOPPED line.
-- Clean-clone check: (recorded below after video render).
+- Clean-clone check: 2× from a fresh clone, following the README
+  literally (`git clone` + `./run.sh`): clone 1 completed in ~1 s
+  (1 booked, 2 replied, exit 0); clone 2 completed in <1 s with
+  `--quiet` (same results), unit tests 14/14 OK, trap pack 10/10 PASS.
+  Total setup time ~1 s — far under the 15-minute judge limit.
 - Secret scan: `grep -r` for keys/tokens — only `.env.example` (no
   values) is committed; `.env` is gitignored.
 
